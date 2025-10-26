@@ -146,7 +146,7 @@ export default function AboutPage() {
               </p>
               <div className="space-y-4 text-muted-foreground font-light leading-relaxed">
                 <p>
-                  12 Eylül 2002 tarihinde Batman'da doğan Hakan Arslan, Arslan
+                  2002 yılında doğan Hakan Arslan, Arslan
                   Group Otomotiv & Jewelry şirketinin ikinci nesil temsilcisi
                   olarak ailenin lüks otomobil ve mücevher sektöründeki mirasını
                   modern bir vizyonla sürdürmektedir.
@@ -163,12 +163,7 @@ export default function AboutPage() {
                   sürdürülebilir lüks ürün anlayışıyla şirketin global
                   pazarlardaki büyümesine öncülük etmektedir.
                 </p>
-                <p>
-                  İngilizce ve Türkçe bilen Hakan Arslan, bugüne kadar Almanya,
-                  İtalya, Macaristan, Hırvatistan, Yunanistan ve Birleşik Arap
-                  Emirlikleri gibi ülkelerde ticari temaslarda bulunmuş, sektör
-                  fuarlarına aktif olarak katılmıştır.
-                </p>
+                
                 <p>
                   İstanbul Beşiktaş'ta yaşayan Hakan, genç yaşına rağmen
                   sektördeki modern vizyonu, liderlik anlayışı ve uluslararası
